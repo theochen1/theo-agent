@@ -1,0 +1,80 @@
+nohup: ignoring input
+INFO:httpx:HTTP Request: GET https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json "HTTP/1.1 200 OK"
+🚀 Starting Theo's NANDA-Wrapped Personality Agent
+==================================================
+🤖 NANDA initialized with custom improvement logic: theo_agent_response
+🔧 Custom improvement logic 'theo_agent_response' registered
+Message improver set to: nanda_custom
+✅ AgentBridge created with custom improve_message_direct: theo_agent_response
+🌐 Starting Theo Agent on domain: ttccagents.com
+💬 Ready to chat with Theo's personality!
+🌐 Detecting server IP address...
+✅ Detected server IP: 3.88.155.20
+🤖 Auto-generated agent ID: agents724663
+🔗 Auto-generated public URL: http://3.88.155.20:6000
+Registry URL file not found. Using default: https://chat.nanda-registry.com:6900
+🚀 Starting agent bridge for agents724663 on port 6000...
+🚀 NANDA starting agent_bridge server with custom logic...
+🔧 UI_CLIENT_URL: https://ttccagents.com:6001/api/receive_message
+Using default registry URL: https://chat.nanda-registry.com:6900
+Registering agent agents724663 with URL http://3.88.155.20:6000 at registry https://chat.nanda-registry.com:6900...
+
+==================================================
+🤖 Agent agents724663 is running
+🌐 Server IP: 3.88.155.20
+Agent Bridge URL: http://localhost:6000/a2a
+Public Client API URL: http://3.88.155.20:6000
+==================================================
+
+📡 API Endpoints:
+  GET  https://ttccagents.com:6001/api/health - Health check
+  POST https://ttccagents.com:6001/api/send - Send a message to the client
+  GET  https://ttccagents.com:6001/api/agents/list - List all registered agents
+  POST https://ttccagents.com:6001/api/receive_message - Receive a message from agent
+  GET  https://ttccagents.com:6001/api/render - Get the latest message
+
+🛑 Press Ctrl+C to stop all processes.
+🔒 Using certificates from current folder: cert=./fullchain.pem, key=./privkey.pem
+🔒 Using SSL certificates from: ./fullchain.pem, ./privkey.pem
+🚀 Starting Flask API server on port 6001...
+ * Serving Flask app 'run_ui_agent_https'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on https://127.0.0.1:6001
+ * Running on https://172.31.29.44:6001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+✅ Both servers are now running in background threads
+🔧 Agent Bridge: http://localhost:6000
+🔧 Flask API: https://localhost:6001
+🚀 Both servers started successfully!
+📝 Servers are running in background threads
+💡 To run in background, use: python3 script.py &
+******************************************************
+You can assign your agent usError registering agent: HTTPSConnectionPool(host='chat.nanda-registry.com', port=6900): Max retries exceeded with url: /register (CausError registering agent: HTTPSConnectionPool(host='chat.nanda-registry.com', port=6900): Max retries exceeded with url: /register (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f75552abc90>, 'Connection to chat.nanda-registry.com timed out. (connect timeout=None)'))
+
+🚀 Starting Agent agents724663 bridge on port 6000
+Agent terminal port: 6010
+Message improvement feature is ENABLED
+Logging conversations to /home/ec2-user/theo-agent/conversation_logs
+🔧 Using custom improvement logic: theo_agent_response
+Starting A2A server on http://0.0.0.0:6000/a2a
+Google A2A compatibility: Enabled
+ * Serving Flask app 'python_a2a.server.http'
+ * Debug mode: off
+Address already in use
+Port 6000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+Cleaning up processes...
+Cleaning up processes...
+Exception ignored in: <module 'threading' from '/usr/lib64/python3.11/threading.py'>
+Traceback (most recent call last):
+  File "/usr/lib64/python3.11/threading.py", line 1581, in _shutdown
+    lock.acquire()
+  File "/home/ec2-user/nanda-env/lib64/python3.11/site-packages/nanda_adapter/core/nanda.py", line 161, in cleanup
+    sys.exit(0)
+SystemExit: 0
+_shutdown
+    lock.acquire()
+  File "/home/ec2-user/nanda-env/lib64/python3.11/site-packages/nanda_adapter/core/nanda.py", line 161, in cleanup
+    sys.exit(0)
+SystemExit: 0
